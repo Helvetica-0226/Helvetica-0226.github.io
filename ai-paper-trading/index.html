@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>研究データのバックアップ | AI Paper Trading Backup</title>
+<style>
+body{max-width:44rem;margin:0 auto;padding:2rem 6vw;color:#152c3d;background:#fafbf9;font:1rem/1.9 system-ui,sans-serif}
+nav,footer{display:flex;flex-wrap:wrap;gap:.5rem 1.4rem;font-size:.91rem}
+a{color:#006858;text-underline-offset:.27em}
+nav a:first-child{margin-right:auto;font-weight:700}
+main{margin:2.2rem auto;border-block:1px solid #bdcec9;padding:2.2rem 0}
+h1{font-size:clamp(1.55rem,5vw,2.35rem);line-height:1.4;letter-spacing:.02em}
+h2{font-size:1.12rem;margin:2rem 0 .3rem}
+p{margin:.4rem 0}main>p:first-of-type{color:#365767;font-size:1.12rem}
+</style>
+</head>
+<body>
+<nav><a href="./index.html">AI Paper Trading Backup</a><a href="./privacy.html">プライバシー</a><a href="./terms.html">利用規約</a></nav>
+<main>
+<h1>研究データのバックアップ</h1>
+<p>BTC/JPY の仮想売買と市場観測の記録を、研究者本人の Google ドライブに保存するための個人研究用ツールです。</p>
+<h2>保存するデータ</h2><p>時刻、買値・売値、接続状態、仮想残高、仮想取引の履歴を SQLite ファイルにまとめます。実際の資産や取引所の注文を扱いません。</p>
+<h2>Google ドライブを使う理由</h2><p>サーバーの障害に備え、日次と容量警告時にデータのコピーを作ります。転送後は、保存先、ファイル名、サイズ、SHA-256 を照合します。</p>
+<h2>アクセス範囲</h2><p>所有者が Google の認証画面で許可した後に、アプリが作成したファイルや、所有者がアプリに指定したファイルにアクセスします。一般向けのログインや売買機能はありません。</p>
+</main>
+<footer>運用者　鳥居健太 <a href="https://github.com/Helvetica-0226">GitHub プロフィール</a></footer>
+</body>
+</html>
